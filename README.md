@@ -20,6 +20,7 @@ Médico y desarrollador de herramientas interactivas para la práctica clínica,
 | :--- | :--- | :--- |
 | [**Avalos Chess**](https://github.com/avaloslucas/avalos-chess) | Ajedrez de escritorio (Rust + Tauri v2 + TypeScript) con SQLite y múltiples motores UCI nativos, más versión web autocontenida. | [📦 `.AppImage`](https://github.com/avaloslucas/avalos-chess/releases/latest) · [🌐 Jugar online](https://avaloslucas.github.io/avalos-chess/) · [Repositorio](https://github.com/avaloslucas/avalos-chess) |
 | [**GNUSync**](https://github.com/avaloslucas/gnusync) | Sincronización de Google Drive en tiempo real al estilo iCloud para Linux, construida con Tauri v2, React y sidecar oficial de `rclone`. | [📦 `.AppImage`](https://github.com/avaloslucas/gnusync/releases/latest) · [Repositorio](https://github.com/avaloslucas/gnusync) |
+| [**PopupClip**](https://github.com/avaloslucas/popupclip) | Mini barra flotante nativa para GNOME (Wayland + XWayland) integrada al systray con búsqueda, copia limpia, traducción inline y envío secuencial a apps. | [📦 `.AppImage`](https://github.com/avaloslucas/popupclip/releases/latest) · [Repositorio](https://github.com/avaloslucas/popupclip) |
 | [**appimage-setup**](https://github.com/avaloslucas/appimage-setup) | Utilidad CLI en Bash para instalar, listar y desinstalar archivos `.AppImage` integrándolos limpiamente al menú del sistema Linux. | [📂 Ver repositorio](https://github.com/avaloslucas/appimage-setup) |
 
 ---
