@@ -108,9 +108,9 @@
       <br/><br/>
       <strong><a href="https://github.com/avaloslucas/popupclip/blob/main/README.en.md">PopupClip</a></strong><br/>
       <a href="https://github.com/avaloslucas/popupclip/releases/latest"><img src="https://img.shields.io/github/v/release/avaloslucas/popupclip?style=flat-square&color=6d28d9&label=release" alt="Release" /></a>
-      <img src="https://img.shields.io/badge/GNOME-Wayland_&_X11-4f46e5?style=flat-square" alt="GNOME" />
+      <img src="https://img.shields.io/badge/Linux-Native_Wayland-4f46e5?style=flat-square" alt="Native Wayland" />
       <img src="https://img.shields.io/badge/UI-ES_/_EN-334155?style=flat-square" alt="ES/EN" />
-      <p>Select any text in GNOME to pop up an <b>instant floating action bar</b> — translate, search, clean-copy, send to other apps, or save to your Scratchpad without GNOME extensions.</p>
+      <p>Select any text on Linux Wayland (Hyprland, Sway, Niri, KDE, GNOME) to pop up an <b>instant floating action bar</b> — translate, search, clean-copy, send to other apps, or save to your Scratchpad without extensions.</p>
       <a href="https://github.com/avaloslucas/popupclip/releases/latest"><img src="https://img.shields.io/badge/📦_Download_Linux-16a34a?style=for-the-badge" alt="Download Linux" /></a>
       <a href="https://github.com/avaloslucas/popupclip/blob/main/README.en.md"><img src="https://img.shields.io/badge/📂_View_Project-1e293b?style=for-the-badge" alt="View Project" /></a>
     </td>

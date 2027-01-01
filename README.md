@@ -108,9 +108,9 @@
       <br/><br/>
       <strong><a href="https://github.com/avaloslucas/popupclip">PopupClip</a></strong><br/>
       <a href="https://github.com/avaloslucas/popupclip/releases/latest"><img src="https://img.shields.io/github/v/release/avaloslucas/popupclip?style=flat-square&color=6d28d9&label=release" alt="Release" /></a>
-      <img src="https://img.shields.io/badge/GNOME-Wayland_&_X11-4f46e5?style=flat-square" alt="GNOME" />
+      <img src="https://img.shields.io/badge/Linux-Wayland_Nativo-4f46e5?style=flat-square" alt="Wayland Nativo" />
       <img src="https://img.shields.io/badge/Idioma-ES_/_EN-334155?style=flat-square" alt="ES/EN" />
-      <p>Seleccioná cualquier texto en GNOME y hacé aparecer una <b>mini barra flotante al instante</b> para traducir, buscar, copiar limpio, enviar a otras apps o guardar en tu Nota de Recortes — sin extensiones.</p>
+      <p>Seleccioná cualquier texto en Linux Wayland (Hyprland, Sway, Niri, KDE, GNOME) y hacé aparecer una <b>mini barra flotante al instante</b> para traducir, buscar, copiar limpio, enviar a otras apps o guardar en tu Nota de Recortes — sin extensiones.</p>
       <a href="https://github.com/avaloslucas/popupclip/releases/latest"><img src="https://img.shields.io/badge/📦_Descargar_Linux-16a34a?style=for-the-badge" alt="Descargar Linux" /></a>
       <a href="https://github.com/avaloslucas/popupclip"><img src="https://img.shields.io/badge/📂_Ver_proyecto-1e293b?style=for-the-badge" alt="Ver proyecto" /></a>
     </td>
